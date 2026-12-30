@@ -4,7 +4,7 @@ Dashboard interativo desenvolvido em Python para análise de desempenho comercia
 
 ## 🖥️ Demonstração
 
-![Dashboard Data Pilot](screenshots/dashboard.png)
+![Dashboard Data Pilot](screenshots/dashboard.png) 
 
 ## 🎯 Objetivo do projeto
 

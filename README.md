@@ -69,6 +69,8 @@ O arquivo `.env` não deve ser publicado no GitHub. Utilize o `.env.example` com
 
    `streamlit run app.py`
 
+![Dashboard Data Pilot](https://raw.githubusercontent.com/daphenypinheiro/data-pilot/main/screenshots/dashboard.png)
+
 ## 👩‍💻 Autoria
 
 Projeto desenvolvido por **Dapheny Pinheiro**.

@@ -2,17 +2,26 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
+import streamlit as st
 import requests
 import os
 from dotenv import load_dotenv
 
 load_dotenv()
 
-OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
-OPENROUTER_MODEL = os.getenv(
-    "OPENROUTER_MODEL",
-    "openrouter/free"
-)
+try:
+    OPENROUTER_API_KEY = st.secrets.get(
+        "OPENROUTER_API_KEY",
+        os.getenv("OPENROUTER_API_KEY")
+    )
+    OPENROUTER_MODEL = st.secrets.get(
+        "OPENROUTER_MODEL",
+        os.getenv("OPENROUTER_MODEL", "openrouter/free")
+    )
+except Exception:
+    OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
+    OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "openrouter/free")
+
 headers = {
     "Authorization": f"Bearer {OPENROUTER_API_KEY}",
     "Content-Type": "application/json"

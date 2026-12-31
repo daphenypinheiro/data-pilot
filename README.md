@@ -1,31 +1,42 @@
 # 📊 Data Pilot — Dashboard Inteligente de Vendas
 
-Dashboard interativo desenvolvido em Python para análise de desempenho comercial, com indicadores de vendas, visualização de dados e integração com inteligência artificial.
+O **Data Pilot** é um dashboard interativo de análise de vendas desenvolvido em Python, com integração de Inteligência Artificial para responder perguntas sobre os dados e explicar indicadores de desempenho.
 
-## 🖥️ Demonstração
+## 🎯 Objetivo
 
-![Dashboard Data Pilot](screenshots/dashboard.png) 
+Transformar dados de vendas em informações úteis para apoiar a análise e a tomada de decisões.
 
-## 🎯 Objetivo do projeto
-
-Transformar dados brutos de vendas em informações úteis para apoiar a tomada de decisões de negócio.
-
-## 📈 Indicadores apresentados
-
-- Receita total
-- Pedidos concluídos
-- Ticket médio
-- Clientes únicos
-- Taxa de cancelamento
-
-## ⚙️ Funcionalidades
+## 🚀 Funcionalidades
 
 - Limpeza e preparação de dados com Pandas.
-- Padronização dos dados de vendas.
-- Cálculo de indicadores de negócio.
+- Conversão e padronização de datas e status.
+- Remoção de duplicatas.
+- Cálculo automático da receita.
+- Dashboard interativo com Streamlit.
+- Indicadores de desempenho:
+  - Receita total.
+  - Pedidos concluídos.
+  - Ticket médio.
+  - Clientes únicos.
+  - Taxa de cancelamento.
 - Filtro por categoria.
-- Gráfico interativo de receita mensal.
-- Integração planejada com IA por meio da API OpenRouter.
+- Gráfico de evolução mensal da receita com Plotly.
+- Assistente de IA integrado ao OpenRouter.
+- Uso de ferramentas Python para calcular indicadores e responder perguntas em linguagem natural.
+
+## 🤖 Inteligência Artificial
+
+O Data Pilot possui um assistente de IA que interpreta perguntas dos usuários, identifica a ferramenta Python adequada, executa o cálculo e apresenta uma explicação simples dos resultados.
+
+**Exemplo de pergunta:**
+
+"Qual foi a receita total das vendas concluídas?"
+
+**Resultado validado:**
+
+R$ 653.416,96.
+
+A regra central do projeto é: **Python calcula, IA explica.**
 
 ## 🛠️ Tecnologias utilizadas
 
@@ -33,41 +44,31 @@ Transformar dados brutos de vendas em informações úteis para apoiar a tomada 
 - Pandas
 - Streamlit
 - Plotly
-- OpenRouter
+- OpenRouter API
 - Git e GitHub
 
-## 🤖 Inteligência Artificial
+## 🔐 Segurança
 
-O projeto utiliza a proposta de integração com modelos de IA via OpenRouter para interpretar perguntas e acionar ferramentas de análise.
+A chave da API é armazenada em variáveis de ambiente ou nos Secrets do Streamlit Cloud.
 
-**Princípio do projeto:** Python calcula os indicadores; a IA interpreta os resultados e explica as informações.
+O arquivo `.env` não deve ser publicado no GitHub. Utilize o `.env.example` como modelo de configuração.
 
-## 🚀 Como executar
+## ▶️ Como executar localmente
 
 1. Clone o repositório:
 
    `git clone https://github.com/daphenypinheiro/data-pilot.git`
 
-2. Entre na pasta:
-
-   `cd data-pilot`
-
-3. Instale as dependências:
+2. Instale as dependências:
 
    `pip install -r requirements.txt`
 
-4. Configure suas variáveis de ambiente utilizando o arquivo `.env.example` como modelo. Insira sua chave da API OpenRouter no arquivo `.env`.
+3. Configure as variáveis no arquivo `.env`.
 
-5. Execute o dashboard:
+4. Execute o dashboard:
 
    `streamlit run app.py`
 
-## 🔐 Segurança
-
-A chave da API deve permanecer no arquivo `.env`, que não deve ser enviado ao GitHub. O arquivo `.env.example` contém apenas um modelo de configuração.
-
 ## 👩‍💻 Autoria
 
-Projeto desenvolvido como parte de um portfólio de análise de dados e Python.
-
-**GitHub:** [daphenypinheiro](https://github.com/daphenypinheiro)
+Projeto desenvolvido por **Dapheny Pinheiro**.
